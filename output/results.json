@@ -1,0 +1,26 @@
+{
+  "rows": 303,
+  "test_rows": 61,
+  "best": "Logistic Regression",
+  "auc_logistic": 0.9577922077922079,
+  "models": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.8261904761904763,
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286
+    },
+    "Decision Tree": {
+      "cv_accuracy": 0.7393707482993197,
+      "accuracy": 0.7868852459016393,
+      "precision": 0.7419354838709677,
+      "recall": 0.8214285714285714
+    },
+    "SVM (tuned)": {
+      "cv_accuracy": 0.8219387755102041,
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8181818181818182,
+      "recall": 0.9642857142857143
+    }
+  }
+}
